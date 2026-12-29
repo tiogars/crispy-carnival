@@ -160,3 +160,7 @@ mkdocs serve -f docs/settings/mkdocs.yml
 ```
 
 Documentation available at `http://localhost:8000`.
+
+## Tests
+
+TODO add tests
